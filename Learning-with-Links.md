@@ -1,4 +1,3 @@
-## List of Learning and their Links.
 
 1. ### Docker
 > i. [Reading a Dockerfile](https://gist.github.com/mukund-codex/c84cc71cb54593e81e3dfcc38842068a) <br>
